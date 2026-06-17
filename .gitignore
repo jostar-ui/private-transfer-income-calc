@@ -1,0 +1,15 @@
+# OS / 에디터 잡파일
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.vscode/
+.idea/
+
+# 민감 자료는 절대 커밋 금지 (통장 내역 등)
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.xlsx
+*.csv
